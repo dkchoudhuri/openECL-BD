@@ -1,0 +1,29 @@
+{
+  "name": "@ecl/core-engine",
+  "version": "0.1.0",
+  "description": "Jurisdiction-agnostic IFRS 9 ECL calculation engine (staging, ECL, dual-run, CET1). Country specifics live in a configuration profile, never in this code.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test src/**/*.test.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "license": "AGPL-3.0-only",
+  "author": "Daipayan Kar Choudhuri"
+}

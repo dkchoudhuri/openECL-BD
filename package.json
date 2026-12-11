@@ -1,0 +1,48 @@
+{
+  "name": "openecl-bd",
+  "private": true,
+  "version": "0.1.0",
+  "description": "openECL-BD — open-source IFRS 9 Expected Credit Loss engine and portal, with a Bangladesh country profile",
+  "license": "AGPL-3.0-only",
+  "author": "Daipayan Kar Choudhuri",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dkchoudhuri/openECL-BD.git"
+  },
+  "homepage": "https://github.com/dkchoudhuri/openECL-BD#readme",
+  "bugs": {
+    "url": "https://github.com/dkchoudhuri/openECL-BD/issues"
+  },
+  "workspaces": [
+    "packages/*",
+    "web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace web",
+    "build": "npm run build --workspace @ecl/core-engine && npm run build --workspace web",
+    "build:engine": "npm run build --workspace @ecl/core-engine",
+    "test": "npm run test --workspace @ecl/core-engine",
+    "db:setup": "node --import tsx scripts/apply-migrations.ts",
+    "db:seed": "node --import tsx scripts/load-seed.ts",
+    "db:users": "node --import tsx scripts/seed-users.ts",
+    "db:gov": "node --import tsx scripts/seed-governance.ts",
+    "edge:prepare": "node --import tsx scripts/prepare-edge.mjs",
+    "db:fit-pd": "node --import tsx scripts/fit-pd-model.mjs",
+    "db:fit-lgd-ead": "node --import tsx scripts/fit-lgd-ead-model.mjs",
+    "db:recompute": "node --import tsx scripts/recompute-seed-results.mjs",
+    "db:reset": "node --import tsx scripts/apply-migrations.ts && node --import tsx scripts/load-seed.ts",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11.10",
+    "dotenv": "^16.4.7",
+    "pg": "^8.13.1",
+    "supabase": "^2.107.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "xlsx": "^0.18.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

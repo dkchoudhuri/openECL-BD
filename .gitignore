@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+*.tsbuildinfo
+
+# env / secrets — never commit Supabase keys
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+
+# editor / OS
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# netlify
+.netlify/
+
+# supabase CLI local state (holds your linked project ref) and generated engine copy
+supabase/.temp/
+supabase/.branches/
+supabase/functions/calc-run/_engine/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Office lock files and scratch copies of workbooks
+~$*
+*_copy.xlsx

@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Build engine
+        run: npm run build:engine
+      - name: Typecheck (engine + web, strict)
+        run: npm run typecheck
+      - name: Engine unit tests
+        run: npm test
+      - name: Build web app
+        run: npm run build
+      - name: Licence headers present
+        run: |
+          missing=$(grep -rL 'SPDX-License-Identifier' packages/core-engine/src web/src scripts supabase/functions supabase/migrations \
+            --include='*.ts' --include='*.tsx' --include='*.mjs' --include='*.sql' | grep -v '/_engine/' || true)
+          if [ -n "$missing" ]; then echo "Missing SPDX header:"; echo "$missing"; exit 1; fi

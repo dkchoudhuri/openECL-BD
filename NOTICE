@@ -1,0 +1,30 @@
+openECL-BD
+Copyright (C) 2026 Daipayan Kar Choudhuri
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, version 3 (AGPL-3.0-only). See the LICENSE file.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU Affero General Public License and DISCLAIMER.md.
+
+Network use (AGPL-3.0 section 13): if you modify this program and make it
+available to users over a network, you must offer those users the Corresponding
+Source of your modified version. The web app links to its source via the
+VITE_SOURCE_URL setting; point it at your fork if you deploy modifications.
+
+Commercial licensing: a commercial licence (without the AGPL obligations) and
+commercial add-ons are available from the copyright holder. See COMMERCIAL.md.
+
+Trademarks: "IFRS" is a trademark of the IFRS Foundation. "Bangladesh Bank" and
+"BRPD" refer to the central bank of Bangladesh and its circulars. They are named
+only to describe the standards and regulations this software implements. This
+project is not affiliated with, sponsored by, or endorsed by either body.
+
+Third-party software: this project depends on open-source packages under their
+own licences (MIT, Apache-2.0, ISC, BSD and similar). See
+THIRD_PARTY_LICENSES.md.
+
+Data: the seed workbook in ./data and the sample in web/src/data/sample.ts are
+entirely synthetic. They describe no real bank, borrower or exposure.
