@@ -1,8 +1,5 @@
 # openECL-BD Contributor License Agreement
 
-> **Status: draft for legal review.** Have a lawyer review this text before the repository
-> is made public.
-
 Thank you for contributing to openECL-BD (the "Project"), maintained by Daipayan Kar
 Choudhuri (the "Maintainer"). This Contributor License Agreement ("Agreement") sets out
 the terms under which you contribute. It protects you and the Project's users, and lets
