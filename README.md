@@ -60,7 +60,7 @@ always agree. Bangladesh's rules are data in the `country_profiles` table, read 
 
 ## Quick start
 
-You need **Node.js 20+**. For a backend, use **Docker** (local Supabase) or a free hosted
+You need **Node.js 22+**. For a backend, use **Docker** (local Supabase) or a free hosted
 Supabase project.
 
 ### 1. Try it without a backend (2 minutes)
