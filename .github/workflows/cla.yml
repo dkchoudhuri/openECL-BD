@@ -17,6 +17,9 @@ permissions:
 
 jobs:
   cla:
+    # Dependabot's commits resolve to the `web-flow` committer in the action's lookup (bots
+    # aren't GraphQL users), so the allowlist can't match them. Bots don't sign CLAs: skip.
+    if: github.event.pull_request.user.login != 'dependabot[bot]' && github.event.issue.user.login != 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: CLA Assistant
