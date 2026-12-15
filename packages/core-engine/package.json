@@ -21,8 +21,8 @@
     "test": "node --import tsx --test \"src/**/*.test.ts\""
   },
   "devDependencies": {
-    "tsx": "^4.19.2",
-    "typescript": "^5.7.2"
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
   },
   "license": "AGPL-3.0-only",
   "author": "Daipayan Kar Choudhuri"
