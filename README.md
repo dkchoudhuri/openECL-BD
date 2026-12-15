@@ -152,6 +152,13 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md); you'll be asked to sign the [CLA](CLA.m
 first pull request. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md), and report
 vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 
+## Contact
+
+Questions, a demo, commercial licensing, implementation or support: **Daipayan Kar Choudhuri**,
+[dkchoudhuri@outlook.com](mailto:dkchoudhuri@outlook.com). For bugs and feature requests, please
+[open an issue](https://github.com/dkchoudhuri/openECL-BD/issues); report security problems as
+described in [SECURITY.md](SECURITY.md), not in a public issue.
+
 ## Licence
 
 Copyright © 2026 Daipayan Kar Choudhuri.
