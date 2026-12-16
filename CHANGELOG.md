@@ -4,7 +4,9 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
-## [0.1.0] — first public release
+## [0.1.0] — 2026-12-16
+
+First public release.
 
 ### Added
 
@@ -25,3 +27,11 @@ All notable changes to this project are documented here. The format follows
   versioned, reproducible official runs.
 - Synthetic seed dataset (300 facilities, 150 borrowers) and a functional + security QA
   suite.
+- `scripts/gen-third-party-licenses.mjs`, which regenerates `THIRD_PARTY_LICENSES.md` from the
+  lockfile.
+
+### Requirements
+
+- Node.js 22 or later. Built with TypeScript 7, React 19, Vite 8 and Supabase.
+
+[0.1.0]: https://github.com/dkchoudhuri/openECL-BD/releases/tag/v0.1.0
